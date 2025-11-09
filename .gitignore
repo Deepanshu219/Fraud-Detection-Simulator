@@ -1,0 +1,10 @@
+venv/
+*.db
+*.sqlite
+*.sqlite3
+fraud.db
+**/pycache/
+*.pyc
+.vscode/
+.DS_Store
+.env
